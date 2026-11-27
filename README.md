@@ -3,7 +3,8 @@
 The website of DummyName Studio, published by GitHub Pages at <https://dummynamestudio.github.io/>.
 
 * `index.html` - the studio's page with the list of games.
-* `<game>/privacy-policy.html` - the privacy policy of each game (`bouncy/` for Bouncy). Its URL
+* `<game>/privacy-policy.html` - the privacy policy of each game (`bouncy/` for Bouncy, `rooksby/`
+  for Rooksby: Crime Puzzle Cases). Its URL
   goes into Play Console (*App content -> Privacy policy*), AdMob (*Privacy & messaging*) and the
   game's own Settings screen.
 * `app-ads.txt` - authorised ad sellers, one file for all games (it must be at the root of the
