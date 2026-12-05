@@ -25,8 +25,9 @@
     <li><strong>Send us an email</strong> at
       <a href="mailto:dummynamestudio@gmail.com?subject=Rooksby%20-%20delete%20my%20data">dummynamestudio@gmail.com</a>
       with the subject <em>"Rooksby - delete my data"</em>.</li>
-    <li>Say roughly when you played and on which phone model. We will reply within 30 days, tell
-      you what we found, and delete the analytics data that can be linked to your device.</li>
+    <li>Say roughly when you played and on which phone model, and, if you played the Daily case, your
+      Play Games name. We will reply within 30 days, tell you what we found, and delete the analytics
+      data that can be linked to your device and your Daily case times and sign-in.</li>
     <li><strong>On your phone</strong>, you can delete the rest yourself at any time:
       <ul>
         <li>uninstall Rooksby, or open <em>Settings &gt; Apps &gt; Rooksby &gt; Storage &gt; Clear
@@ -60,6 +61,11 @@
     <tr><td>Achievements and their progress, the saved game (progress)</td><td>Google Play Games, in
       your Play Games profile and Google account</td><td>when you delete the game's data in Google
       Play Games</td></tr>
+    <tr><td>Daily case: your times, with your Play Games name and Firebase user ID</td><td>Firebase
+      (Cloud Firestore)</td><td>automatically, 30 days after their day ends, at the latest a week
+      later (sooner on request)</td></tr>
+    <tr><td>Daily case: your Firebase sign-in, linked to your Play Games player ID</td><td>Firebase
+      Authentication</td><td>on request</td></tr>
     <tr><td>Advertising data (advertising ID, IP address, ad interactions)</td><td>Google
       AdMob</td><td>according to Google's policy; resetting your advertising ID unlinks it from your
       phone</td></tr>

@@ -11,7 +11,7 @@
   <header>
     <img src="icon.png" alt="Rooksby">
     <h1>Rooksby - Privacy Policy</h1>
-    <p class="muted">Effective date: November 28, 2026</p>
+    <p class="muted">Effective date: December 5, 2026</p>
   </header>
 
   <div class="panel">
@@ -21,8 +21,9 @@
     question about this policy or your data, write to <a href="mailto:dummynamestudio@gmail.com">dummynamestudio@gmail.com</a>.</p>
     <p>In short: we do not ask for your name, email address or any account of ours, and we do not
     sell personal information. The Game uses services of Google to show ads, to sell the one-time
-    purchase "Remove ads", to understand how the Game is played and to offer Google Play Games
-    achievements and a cloud save of your progress. These services collect some device
+    purchase "Remove ads", to understand how the Game is played, to offer Google Play Games
+    achievements and a cloud save of your progress, and to run the Daily case, whose table of times
+    shows your Play Games name and your time to other players. These services collect some device
     information, as described below.</p>
   </div>
 
@@ -76,7 +77,7 @@
   are opened; when a case starts and how it ends (solved, left or skipped), its kind and
   difficulty, the time it took, the hints used, the accusations made and undo steps; the picture
   pieces received and placed and the episodes opened; the help cards seen; the Random case and
-  Case of the day cards; your answer to the ad consent form (whether ads may be shown); ads shown
+  Daily case cards; your answer to the ad consent form (whether ads may be shown); ads shown
   and whether a rewarded video was watched to the end; the "Remove ads" purchase (opened,
   completed or cancelled, restored) and its price as reported by Google Play; achievements
   unlocked; signing in to Google Play Games; when the Game asked for a rating, your answer to its
@@ -100,6 +101,17 @@
   stored in your Google account and only the Game can read it. Google decides how your
   achievements are shown according to your Play Games settings. The Game does not receive your
   email address.</p>
+
+  <h3>Firebase (the Game's settings and the Daily case)</h3>
+  <p>When it starts, the Game reads its settings from Google's Firebase (for example which versions
+  can play the Daily case); Firebase uses an installation ID of the Game for this.</p>
+  <p>The Daily case, a new case every day, needs Google Play Games. When you open it, the Game signs
+  in to Firebase with your Play Games account, which gives it a Firebase user ID linked to your Play
+  Games player ID. When you solve the day's case, the Game sends your Firebase user ID, your Play
+  Games name, the day, the case and your time to Firebase (Cloud Firestore). <strong>Other players of
+  the Daily case see your Play Games name and your time</strong> in the table of that day, and the
+  Game shows you theirs. If you do not want this, do not play the Daily case; the rest of the Game
+  does not need it.</p>
 
   <h3>Google Play</h3>
   <p>Google Play may provide us with aggregated statistics and crash and performance reports about
@@ -127,7 +139,9 @@
     <li>to understand how the Game is played, tune the cases, find problems and improve it
       (legitimate interest);</li>
     <li>to offer Google Play Games achievements and the cloud save (performance of the service you
-      chose to use).</li>
+      chose to use);</li>
+    <li>to run the Daily case and its table of times (performance of the service you chose to use),
+      and to read the Game's settings (legitimate interest in a working Game).</li>
   </ul>
 
   <h2>4. Your choices</h2>
@@ -143,6 +157,8 @@
       ads, in your device settings (Settings &gt; Privacy &gt; Ads on most Android devices).</li>
     <li><strong>Play Games:</strong> you can manage or delete your Play Games profile in the
       Google Play Games app.</li>
+    <li><strong>Daily case:</strong> it is optional; to have your times and your Firebase sign-in
+      deleted at once, write to us (see <a href="delete-data.html">Delete your data</a>).</li>
     <li><strong>Deletion and other requests:</strong> the steps are on the page
       <a href="delete-data.html">Delete your data</a>. You can uninstall the Game at any time. To
       ask for access to, or deletion of, data collected about your use of the Game, write to
@@ -159,7 +175,9 @@
   analytics data linked to your device's identifiers - the app instance ID, the advertising ID
   and the properties listed above (language, cases solved, "Remove ads") - is deleted
   automatically 14 months after you last played; each time you play, this period starts again.
-  Data held
+  The times of the Daily case (with your Play Games name and Firebase user ID) are deleted 30 days
+  after their day ends, at the latest a week later; your Firebase sign-in for the Daily case is kept
+  while you play it and deleted on request. Data held
   by Google is kept according to Google's policies. Google processes data on servers in several
   countries, including the United States, using safeguards recognised by law, such as standard
   contractual clauses.</p>
