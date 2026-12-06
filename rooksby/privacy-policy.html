@@ -57,9 +57,11 @@
   case), a full-screen ad before some cases and, only when you choose to watch one, a rewarded video
   for an extra hint or to skip a case. To show ads, measure them and prevent fraud, AdMob may
   collect your device's advertising ID, IP address, device and app information, and your
-  interactions with ads. On iPhone and iPad the Game never asks for permission to track you (App
-  Tracking Transparency), so AdMob does not receive the device's advertising identifier (IDFA); it
-  may use the identifier for vendor (IDFV), which differs between developers. Before any ad is requested, the Game asks Google's User Messaging Platform
+  interactions with ads. On iPhone and iPad the Game asks once, after Google's consent form, for your
+  permission to track you (Apple's App Tracking Transparency); where Google's consent form applies, it
+  asks only if you agreed there to personalized ads. Only if you allow it does AdMob receive the
+  device's advertising identifier (IDFA); otherwise it may use the identifier for vendor (IDFV), which
+  differs between developers. Before any ad is requested, the Game asks Google's User Messaging Platform
   whether a privacy choice is needed where you live: in the European Economic Area, the United
   Kingdom and Switzerland, Google's consent form asks for your consent; in US states with privacy
   laws, Google's privacy message lets you opt out of the use of your data for personalized ads.
@@ -181,7 +183,8 @@
       being used for personalized ads.</li>
     <li><strong>Advertising ID:</strong> you can reset or delete it, and opt out of personalized
       ads, in your device settings (Settings &gt; Privacy &gt; Ads on most Android devices). On
-      iPhone and iPad the Game does not use the advertising identifier: it never asks to track you.</li>
+      iPhone and iPad you can allow or deny tracking when the Game asks, and change it at any time in
+      Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
     <li><strong>Play Games:</strong> you can manage or delete your Play Games profile in the
       Google Play Games app.</li>
     <li><strong>Game Center and iCloud:</strong> you can sign out of Game Center and manage what
